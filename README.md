@@ -2,7 +2,7 @@
 
 A clean, modern and responsive e-commerce website built using HTML and CSS.
 
-🌐 **[Live Demo](https://novacart-omega-sepia.vercel.app)**
+🌐 **[Live Demo](https://novacart-ecommerce-eta.vercel.app)**
 
 ## ✨ Features
 
