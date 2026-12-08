@@ -9,16 +9,20 @@ body{
     background: #f8f9fa;
 }
 
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #fff;
+}
+
 .navbar{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-direction: row;
     padding: 15px 60px;
-    background: #fff;
     box-shadow: 0 2px 8px rgba(0,0,0,.1);
-    position: sticky;
-    top: 0;
-    z-index: 100;
 }
 
 .logo a{
@@ -162,13 +166,12 @@ body{
 .card{
     background: #fff;
     border-radius: 12px;
-    overflow: hidden;
     box-shadow: 0 5px 15px rgba(0,0,0,.08);
     transition: .3s;
 }
 
 .card:hover{
-    transform: translateY(-8px);
+    transform: translateY(5px);
     box-shadow: 0 12px 25px rgba(0,0,0,.15);
 }
 
@@ -337,7 +340,7 @@ footer p{
 
 /* =========================
    Mobile (768px)
-========================= */
+ ========================= */
 
 @media (max-width:768px){
 
@@ -361,6 +364,7 @@ footer p{
     .hero-text p{
         font-size:16px;
     }
+
 
     .categories,
     .products,
