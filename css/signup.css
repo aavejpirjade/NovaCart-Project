@@ -1,22 +1,27 @@
+/* Sign-Up (Mobile-first) */
 
 .signup{
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 85vh;
+    flex: 1;
+    min-height: 100vh;
+    width: 100%;
     background: #eef5ff;
-    padding: 40px 20px;
+    padding: 24px 16px;
 }
 
 .signup-box{
-    width: 400px;
-    background: white;
-    padding: 35px;
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    padding: 24px 20px;
     border-radius: 12px;
     box-shadow: 0 5px 15px rgba(0,0,0,.1);
 }
 
 .signup-box h2{
+    font-size: clamp(1.375rem, 2.5vw, 1.625rem);
     text-align: center;
     margin-bottom: 10px;
     color: #222;
@@ -25,7 +30,8 @@
 .signup-box p{
     text-align: center;
     color: #666;
-    margin-bottom: 25px;
+    margin-bottom: 24px;
+    font-size: 15px;
 }
 
 .input-box{
@@ -34,26 +40,29 @@
     border: 1px solid #ddd;
     border-radius: 6px;
     padding: 12px;
-    margin-bottom: 18px;
+    margin-bottom: 16px;
 }
 
 .input-box i{
     color: #2563eb;
     margin-right: 10px;
+    flex-shrink: 0;
 }
 
 .input-box input{
     width: 100%;
+    min-width: 0;
     border: none;
     outline: none;
-    font-size: 15px;
+    font-size: 16px;
 }
 
 .signup-box button{
     width: 100%;
+    min-height: 44px;
     padding: 12px;
     background: #2563eb;
-    color: white;
+    color: #fff;
     border: none;
     border-radius: 6px;
     font-size: 16px;
@@ -67,6 +76,7 @@
 
 .login-link{
     margin-top: 20px;
+    margin-bottom: 0;
     font-size: 14px;
 }
 
@@ -74,4 +84,18 @@
     color: #2563eb;
     text-decoration: none;
     font-weight: 600;
+}
+
+@media (min-width: 576px){
+    .signup{
+        padding: 40px 20px;
+    }
+
+    .signup-box{
+        padding: 35px;
+    }
+
+    .input-box{
+        margin-bottom: 18px;
+    }
 }
